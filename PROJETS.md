@@ -51,6 +51,8 @@ Ce portfolio présente des études de cas de projets universitaires. Certains tr
 
 ## Jeu de la vie neuronal
 
+[Consulter la démonstration indépendante et ses graphiques](https://github.com/ArnoldKamgaing/Neural-Game-of-Life) — préparée pour le portfolio avec assistance de ChatGPT, sans le squelette pédagogique d'origine.
+
 **Objectif :** comparer un automate cellulaire classique et une approche utilisant un réseau neuronal pour estimer le nombre de voisins vivants.
 
 - 100 exemples synthétiques de huit caractéristiques binaires ; séparation entraînement/test de 80/20.
