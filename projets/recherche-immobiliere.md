@@ -98,6 +98,6 @@ L'étude utilise un bootstrap apparié par groupes d'annonces (5 000 tirages). L
 
 ## 6. Disponibilité
 
-Cette étude de cas synthétise un projet universitaire à partir de ses résultats documentés. Le code complet, les données brutes et les identifiants de connexion ne sont pas publiés ici. Les résultats sont ceux de l'expérience du projet, non des résultats réexécutés lors de la rédaction de cette page.
+Cette étude de cas synthétise un projet universitaire à partir de ses résultats documentés. Le [dépôt public du projet](https://github.com/ArnoldKamgaing/Canada-Housing-Data-Science) contient le code nettoyé, la documentation et les graphiques. Les données brutes et les identifiants de connexion ne sont pas publiés. Les résultats sont ceux de l'expérience du projet, non des résultats réexécutés lors de la rédaction de cette page.
 
 [Retour aux projets](../PROJETS.md) · [Profil GitHub](../README.md)
