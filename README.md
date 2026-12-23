@@ -12,7 +12,7 @@ Je m'intéresse à la transformation des données en solutions concrètes : anal
 
 | Projet universitaire | Réalisations et compétences |
 |---|---|
-| [Recherche immobilière et prédiction des prix](projets/recherche-immobiliere.md) | MongoDB Atlas, recherche sémantique, API REST, régression sur 25 544 observations ; MAE test de 363,37 CAD (XGBoost) |
+| [Recherche immobilière et prédiction des prix](https://github.com/ArnoldKamgaing/Canada-Housing-Data-Science) ([étude de cas](projets/recherche-immobiliere.md)) | MongoDB Atlas, recherche sémantique, API REST, régression sur 25 544 observations ; MAE test de 363,37 CAD (XGBoost) |
 | [Optimisation génétique de réseaux neuronaux](PROJETS.md#optimisation-génétique-de-réseaux-neuronaux) | Python, MLPClassifier, optimisation génétique ; score de sélection observé : 97,78 % |
 | [Analyse et cartographie géospatiales](PROJETS.md#analyse-et-cartographie-géospatiales) | Pandas, GeoPandas, nettoyage, analyse exploratoire et visualisation |
 | [Jeu de la vie neuronal](PROJETS.md#jeu-de-la-vie-neuronal) | MLPRegressor, simulation ; R² = 0,9884 sur un test synthétique |
