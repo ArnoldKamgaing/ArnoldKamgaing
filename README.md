@@ -1,16 +1,43 @@
-## Hi there 👋
+# Arnold Ulrich Kamgaing Koudjou
 
-<!--
-**ArnoldKamgaing/ArnoldKamgaing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Étudiant en informatique — Science des données | Intelligence artificielle | Développement logiciel**
 
-Here are some ideas to get you started:
+Université du Québec à Trois-Rivières (UQTR) · Québec, Canada
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Je m'intéresse à la transformation des données en solutions concrètes : analyse exploratoire, apprentissage automatique, recherche sémantique et développement d'applications. Je recherche un stage en science des données, en intelligence artificielle ou en développement informatique.
+
+[LinkedIn](https://www.linkedin.com/in/arnold-ulrich-kamgaing-koudjou-b89a03328) · [Portfolio de projets](PROJETS.md)
+
+## Projets sélectionnés
+
+| Projet universitaire | Réalisations et compétences |
+|---|---|
+| [Recherche immobilière et prédiction des prix](PROJETS.md#recherche-immobilière-et-prédiction-des-prix) | Recherche sémantique, MongoDB Atlas, embeddings, API REST, régression |
+| [Optimisation génétique de réseaux neuronaux](PROJETS.md#optimisation-génétique-de-réseaux-neuronaux) | Python, MLPClassifier, optimisation génétique ; score de sélection observé : 97,78 % |
+| [Analyse et cartographie géospatiales](PROJETS.md#analyse-et-cartographie-géospatiales) | Pandas, GeoPandas, nettoyage, analyse exploratoire et visualisation |
+| [Jeu de la vie neuronal](PROJETS.md#jeu-de-la-vie-neuronal) | MLPRegressor, simulation ; R² = 0,9884 sur un test synthétique |
+| [Sérialisation et désérialisation JSON](PROJETS.md#sérialisation-et-désérialisation-json) | Java, réflexion, programmation orientée objet |
+| [Programmation système en C](PROJETS.md#programmation-système-en-c) | Linux, gestion de mémoire, mini-shell et processus |
+
+Les fiches décrivent les travaux universitaires, y compris les projets réalisés en équipe. Elles précisent les méthodes et limites des résultats expérimentaux.
+
+## Compétences techniques
+
+| Domaine | Technologies |
+|---|---|
+| Analyse de données | Python, Pandas, NumPy, GeoPandas, Matplotlib, Jupyter |
+| Apprentissage automatique | scikit-learn, régression, classification, réseaux neuronaux, algorithmes génétiques |
+| Bases de données | SQL, MongoDB Atlas, recherche vectorielle |
+| Développement | Java, C, C#, JavaScript, HTML/CSS, Node.js, Express, API REST |
+| Outils et conception | Git, GitLab, Linux, UML |
+
+## Formation
+
+**Baccalauréat en informatique — cheminement science des données**  
+Université du Québec à Trois-Rivières (UQTR), depuis 2025
+
+## English summary
+
+Computer Science undergraduate specializing in Data Science at Université du Québec à Trois-Rivières. Seeking an internship in data science, artificial intelligence, data analytics or software development. Academic projects include semantic search, predictive modeling, neural networks, geospatial analytics and software development.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/arnold-ulrich-kamgaing-koudjou-b89a03328)
