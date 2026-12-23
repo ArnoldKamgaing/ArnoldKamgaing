@@ -1,6 +1,6 @@
 # Recherche sémantique de logements et prédiction des loyers au Canada
 
-**Projet universitaire en équipe — UQTR, science des données (2026)**
+**Arnold Ulrich Kamgaing Koudjou — UQTR, science des données (2026)**
 
 Application web associant recherche vectorielle, gestion de données et apprentissage automatique sur des annonces immobilières canadiennes.
 
@@ -98,6 +98,6 @@ L'étude utilise un bootstrap apparié par groupes d'annonces (5 000 tirages). L
 
 ## 6. Disponibilité
 
-Cette étude de cas synthétise un travail universitaire collectif à partir de ses résultats documentés. Le code complet, les données brutes et les identifiants de connexion ne sont pas publiés ici. Les résultats sont ceux de l'expérience du projet, non des résultats réexécutés lors de la rédaction de cette page.
+Cette étude de cas synthétise un projet universitaire à partir de ses résultats documentés. Le code complet, les données brutes et les identifiants de connexion ne sont pas publiés ici. Les résultats sont ceux de l'expérience du projet, non des résultats réexécutés lors de la rédaction de cette page.
 
 [Retour aux projets](../PROJETS.md) · [Profil GitHub](../README.md)
