@@ -41,6 +41,8 @@ Ce portfolio présente des études de cas de projets universitaires. Certains tr
 
 ## Analyse et cartographie géospatiales
 
+[Consulter l'étude de cas et les résultats enregistrés](https://github.com/ArnoldKamgaing/Geospatial-Data-Analysis) — données et notebook non publiés.
+
 **Objectif :** exploiter des données géographiques (villes, pays et coordonnées) pour en faciliter l'interprétation.
 
 - Collecte, nettoyage, transformation et structuration.
