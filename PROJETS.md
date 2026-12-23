@@ -2,9 +2,11 @@
 
 Université du Québec à Trois-Rivières (UQTR) — Baccalauréat en informatique, cheminement science des données.
 
-Ce portfolio présente des études de cas de projets universitaires. Certains travaux ont été réalisés en équipe ; les résultats présentés correspondent aux expérimentations du projet, et non à des résultats individuels ou à des performances en production. Les codes sources ne sont pas inclus dans ces fiches.
+Ce portfolio présente des études de cas de projets universitaires. Certains travaux ont été réalisés en équipe ; les résultats présentés correspondent aux expérimentations du projet, et non à des résultats individuels ou à des performances en production. Les codes sources disponibles sont liés depuis les fiches correspondantes.
 
 ## Recherche immobilière et prédiction des prix
+
+[Consulter le code et les graphiques](https://github.com/ArnoldKamgaing/Canada-Housing-Data-Science) · [Étude de cas détaillée](projets/recherche-immobiliere.md)
 
 **Objectif :** rechercher des logements par une requête en langage naturel et étudier la prédiction de leur prix.
 
