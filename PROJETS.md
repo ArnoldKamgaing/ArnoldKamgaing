@@ -19,6 +19,8 @@ Ce portfolio présente des études de cas de projets universitaires. Certains tr
 
 ## Optimisation génétique de réseaux neuronaux
 
+[Consulter le notebook et la documentation](https://github.com/ArnoldKamgaing/Genetic-Algorithm-Neural-Network)
+
 **Objectif :** explorer les hyperparamètres d'un MLPClassifier pour reconnaître des chiffres manuscrits (jeu Digits de scikit-learn).
 
 - Séparation des données : 75 % entraînement, 25 % évaluation.
