@@ -18,7 +18,8 @@ Je m'intéresse à la transformation des données en solutions concrètes : anal
 | [Jeu de la vie neuronal](https://github.com/ArnoldKamgaing/Neural-Game-of-Life) ([étude de cas](PROJETS.md#jeu-de-la-vie-neuronal)) | MLPRegressor, simulation ; R² = 0,9884 sur un test synthétique |
 | [Sérialisation et désérialisation JSON](https://github.com/ArnoldKamgaing/Java-JSON-Serialization) (étude de cas) | Java, réflexion, programmation orientée objet |
 | [Moteur de jeu de cartes](https://github.com/ArnoldKamgaing/CSharp-Card-Game-Engine) (étude de cas) | C#, .NET, événements, stratégies, programmation asynchrone |
-| [Programmation système en C](PROJETS.md#programmation-système-en-c) | Linux, gestion de mémoire, mini-shell et processus |
+| [Gestionnaire de mémoire en C](https://github.com/ArnoldKamgaing/C-Memory-Allocator) (étude de cas) | Linux, mmap, fragmentation ; 12/12 vérifications réussies |
+| [Serveur multithread en C](https://github.com/ArnoldKamgaing/C-Multithreaded-File-Server) (étude de cas) | TCP, POSIX Threads, synchronisation ; 8/8 groupes de tests réseau réussis |
 
 Les fiches décrivent les travaux universitaires, y compris les projets réalisés en équipe. Elles précisent les méthodes et limites des résultats expérimentaux.
 
