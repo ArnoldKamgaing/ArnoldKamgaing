@@ -72,6 +72,8 @@ Ces métriques évaluent l'estimation du nombre de voisins, pas la fidélité de
 
 ## Sérialisation et désérialisation JSON
 
+[Consulter la fiche du projet](https://github.com/ArnoldKamgaing/Java-JSON-Serialization) — code non publié dans l'attente de l'autorisation de l'enseignant.
+
 **Objectif :** étudier la conversion d'objets Java en JSON et leur reconstruction, sans bibliothèque JSON externe.
 
 - Introspection et réflexion.
@@ -79,6 +81,14 @@ Ces métriques évaluent l'estimation du nombre de voisins, pas la fidélité de
 - Traitement des types simples, objets imbriqués et collections.
 
 **Technologies :** Java, programmation orientée objet, réflexion.
+
+## Moteur de jeu de cartes en C#
+
+[Consulter la fiche du projet](https://github.com/ArnoldKamgaing/CSharp-Card-Game-Engine) — code non publié dans l'attente de l'autorisation de l'enseignant.
+
+**Objectif :** simuler des parties de cartes entre joueurs automatisés à l'aide d'une architecture orientée objet et événementielle.
+
+**Technologies :** C#, .NET, LINQ, événements, programmation asynchrone.
 
 ## Programmation système en C
 
