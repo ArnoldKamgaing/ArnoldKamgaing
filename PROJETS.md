@@ -90,14 +90,22 @@ Ces métriques évaluent l'estimation du nombre de voisins, pas la fidélité de
 
 **Technologies :** C#, .NET, LINQ, événements, programmation asynchrone.
 
-## Programmation système en C
+## Gestionnaire de mémoire en C
 
-Deux projets universitaires portant sur les systèmes d'exploitation :
+[Consulter l'étude de cas](https://github.com/ArnoldKamgaing/C-Memory-Allocator) — documentation uniquement.
 
-- Gestion de mémoire : exploration de l'allocation, de la gestion de blocs et de la mémoire virtuelle avec mmap et munmap.
-- Mini-shell : création de processus, tâches en arrière-plan et récupération des processus avec waitpid.
+Projet en équipe : allocation de mémoire, fragmentation et mémoire virtuelle. Ma contribution documentée porte sur l'allocateur réel et l'analyse théorique. **12/12 vérifications réussies** après recompilation.
 
-**Technologies :** C, Linux, programmation système.
+## Serveur multithread en C
+
+[Consulter l'étude de cas](https://github.com/ArnoldKamgaing/C-Multithreaded-File-Server) — documentation uniquement.
+
+Projet en équipe : architecture client-serveur TCP, threads POSIX, synchronisation et file de tâches. Contribution personnelle documentée : lots B, C et E et analyse technique. **8/8 groupes de tests réseau réussis**, ainsi que les tests unitaires exécutés.
+
+## Mini-shell Linux
+
+Projet universitaire de programmation système : création de processus, tâches en arrière-plan et récupération de processus avec waitpid. Cette fiche reste à compléter.
+
 
 ---
 
