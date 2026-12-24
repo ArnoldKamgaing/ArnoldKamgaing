@@ -25,7 +25,7 @@ Je recherche un stage en science des données, en analyse de données ou en dév
 | **[Gestionnaire de mémoire en C](https://github.com/ArnoldKamgaing/C-Memory-Allocator)** | Linux, mémoire virtuelle, allocation et fragmentation ; 12/12 vérifications réussies. |
 | **[Moteur de jeu de cartes en C#](https://github.com/ArnoldKamgaing/CSharp-Card-Game-Engine)** | .NET, programmation orientée objet, événements et programmation asynchrone. |
 
-Certains projets universitaires sont collectifs ; les fiches précisent les contributions personnelles, les conditions des tests et les limites des résultats. Les solutions évaluées dont la publication n'est pas autorisée sont présentées sous forme d'études de cas.
+Certains projets universitaires sont collectifs ; les fiches précisent les contributions personnelles, les conditions des tests et les limites des résultats. Plusieurs travaux sont présentés uniquement sous forme d'études de cas, dans l'attente de l'autorisation de diffuser leur code.
 
 ## Compétences techniques
 
