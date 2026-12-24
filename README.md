@@ -16,7 +16,8 @@ Je m'intéresse à la transformation des données en solutions concrètes : anal
 | [Optimisation génétique de réseaux neuronaux](https://github.com/ArnoldKamgaing/Genetic-Algorithm-Neural-Network) | Python, MLPClassifier, optimisation génétique ; score de sélection observé : 97,78 % |
 | [Analyse et cartographie géospatiales](https://github.com/ArnoldKamgaing/Geospatial-Data-Analysis) (étude de cas) | Pandas, GeoPandas, 99 villes ; 96 % de correspondance spatiale |
 | [Jeu de la vie neuronal](https://github.com/ArnoldKamgaing/Neural-Game-of-Life) ([étude de cas](PROJETS.md#jeu-de-la-vie-neuronal)) | MLPRegressor, simulation ; R² = 0,9884 sur un test synthétique |
-| [Sérialisation et désérialisation JSON](PROJETS.md#sérialisation-et-désérialisation-json) | Java, réflexion, programmation orientée objet |
+| [Sérialisation et désérialisation JSON](https://github.com/ArnoldKamgaing/Java-JSON-Serialization) (étude de cas) | Java, réflexion, programmation orientée objet |
+| [Moteur de jeu de cartes](https://github.com/ArnoldKamgaing/CSharp-Card-Game-Engine) (étude de cas) | C#, .NET, événements, stratégies, programmation asynchrone |
 | [Programmation système en C](PROJETS.md#programmation-système-en-c) | Linux, gestion de mémoire, mini-shell et processus |
 
 Les fiches décrivent les travaux universitaires, y compris les projets réalisés en équipe. Elles précisent les méthodes et limites des résultats expérimentaux.
